@@ -104,6 +104,10 @@ video are also in the
 The source code is kept in a **private repository**. It is available on request for hiring and
 technical review; please get in touch through GitHub.
 
+<p align="center">
+  <img src="assets/source/private-repo.png" width="800" alt="The private DailyVocab source repository on GitHub" />
+</p>
+
 ## Contact
 
 GitHub: [@qalvinahmad](https://github.com/qalvinahmad)
