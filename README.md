@@ -50,6 +50,7 @@ It is built with Flutter, so the same app runs on Android, iOS, the web and desk
 - **AI Topic Deck Builder**: instant curated topic packs that work offline (business English, travel,
   idioms) or custom decks generated through OpenRouter with the user's own API key, with clear messages
   when offline, rate-limited or the key is rejected.
+- **Home-screen widget (Android and iOS 17+)**: the next due word, due count and streak, with reveal and next buttons right on the home screen.
 - **Rich word details**: CEFR level (A1–C2), part of speech, pronunciation guide and an example sentence.
 - **Multilingual**: 7 built-in language decks and an interface in 15 languages.
 - **Private by design**: no account, no analytics or tracking; progress stays on the device.
@@ -88,14 +89,14 @@ OpenRouter API (AI-generated topic decks)
 | <img src="assets/screenshots/07-speed-quiz.png" width="200" alt="Speed quiz" /><br/>Speed quiz | <img src="assets/screenshots/08-ai-topic-builder.png" width="200" alt="AI Topic Deck Builder" /><br/>AI Topic Deck Builder | <img src="assets/screenshots/09-add-word.png" width="200" alt="Add word" /><br/>Add word |
 | <img src="assets/screenshots/10-settings.png" width="200" alt="Settings" /><br/>Settings | <img src="assets/screenshots/11-settings-srs.png" width="200" alt="Settings: spaced repetition" /><br/>Settings (SRS) | <img src="assets/screenshots/12-japanese-deck.png" width="200" alt="Japanese deck" /><br/>Japanese deck |
 
-Screenshots come from the real app build with sample decks. Full-resolution files and the walkthrough
+Screenshots come from the web build of the app with sample decks. Full-resolution files and the walkthrough
 video are also in the
 [Google Drive showcase folder](https://drive.google.com/drive/folders/1QBPQpMihD2tvTJx9OytO59ac04GAlyYO).
 
 ## Demo
 
 - **Web demo:** [dailyvocab-seven.vercel.app](https://dailyvocab-seven.vercel.app)
-- **Walkthrough video (MP4):** [Google Drive](https://drive.google.com/file/d/1by8cEvpcgvGTlSkVatS056kEs96ClmeJ/view)
+- **Walkthrough video (MP4):** [assets/promo.mp4](assets/promo.mp4)
 - **Android APK:** not published here yet. When it is, it will appear under this repository's
   [Releases](https://github.com/qalvinahmad/dailyvocab/releases).
 
