@@ -8,11 +8,11 @@
 A distraction-free, offline-first multilingual vocabulary trainer with spaced repetition, cloze practice, speed games and an AI topic deck builder.</p>
 
 <p align="center">
-  <img alt="Platform: Android | iOS | Web | Desktop" src="https://img.shields.io/badge/platform-Android%20%7C%20iOS%20%7C%20Web%20%7C%20Desktop-E91E63" />
-  <img alt="Flutter 3.50" src="https://img.shields.io/badge/Flutter-3.50-02569B?logo=flutter&logoColor=white" />
-  <img alt="Dart 3.14" src="https://img.shields.io/badge/Dart-3.14-0175C2?logo=dart&logoColor=white" />
-  <img alt="Spaced repetition: SM-2 style" src="https://img.shields.io/badge/Spaced%20Repetition-SM--2%20style-blueviolet" />
-  <img alt="Storage: on-device" src="https://img.shields.io/badge/Storage-on--device-success" />
+  <img alt="Platform: Android | iOS | Web | Desktop" src="https://img.shields.io/badge/platform-Android%20%7C%20iOS%20%7C%20Web%20%7C%20Desktop-black" />
+  <img alt="Flutter 3.50" src="https://img.shields.io/badge/Flutter-3.50-black?logo=flutter&logoColor=white" />
+  <img alt="Dart 3.14" src="https://img.shields.io/badge/Dart-3.14-black?logo=dart&logoColor=white" />
+  <img alt="Spaced repetition: SM-2 style" src="https://img.shields.io/badge/Spaced%20Repetition-SM--2%20style-black" />
+  <img alt="Storage: on-device" src="https://img.shields.io/badge/Storage-on--device-black" />
 </p>
 
 > 🇮🇩 **Ringkasan:** DailyVocab adalah aplikasi Flutter untuk belajar kosakata multibahasa: Spaced Repetition gaya SM-2, flashcard, latihan cloze dalam kalimat, permainan speed match, kuis cepat, dan AI Topic Deck Builder. Semua dek dan progres tersimpan di perangkat, tanpa akun. Repositori ini adalah *showcase* publik; kode sumber bersifat privat.
